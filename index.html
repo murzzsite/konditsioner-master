@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КлиматМастер — Монтаж и обслуживание кондиционеров</title>
+  <meta name="description" content="Установка кондиционеров под ключ. Гарантия 3 года. Выезд в день обращения. Официальный сервис Daikin, Mitsubishi, Samsung, LG.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#0ea5e9"/><path d="M8 16h16M12 10l4 6 4-6M12 22l4-6 4 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="logo__text">КлиматМастер<span class="logo__suffix"> — кондиционеры</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#advantages">Преимущества</a>
+      <a href="#services">Услуги</a>
+      <a href="#price">Прайс</a>
+      <a href="#process">Процесс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a href="tel:+78001234567" class="header__phone">8 800 123-45-67</a>
+      <a href="#contact" class="btn btn--sm">Заявка</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">Официальный сервис · Гарантия 3 года</div>
+      <h1 class="hero__title">Монтаж кондиционеров<br><span class="accent">под ключ</span> за 1 день</h1>
+      <p class="hero__sub">Установка, обслуживание и ремонт кондиционеров любых марок. Выезд мастера в день обращения. Работаем без выходных.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--primary">Рассчитать стоимость</a>
+        <a href="tel:+78001234567" class="btn btn--outline">Позвонить сейчас</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat"><span class="hero__num" data-target="2400">0</span><span class="hero__num-suffix">+</span><span>установок</span></div>
+        <div class="hero__stat"><span class="hero__num" data-target="8">0</span><span class="hero__num-suffix"> лет</span><span>на рынке</span></div>
+        <div class="hero__stat"><span class="hero__num" data-target="97">0</span><span class="hero__num-suffix">%</span><span>довольных клиентов</span></div>
+        <div class="hero__stat"><span class="hero__num" data-target="24">0</span><span class="hero__num-suffix">/7</span><span>поддержка</span></div>
+      </div>
+    </div>
+    <div class="hero__card reveal">
+      <div class="hero__card-title">Бесплатный расчёт</div>
+      <p class="hero__card-sub">Пришлём точную смету за 15 минут</p>
+      <form class="hero__form" id="heroForm">
+        <input type="text" name="name" placeholder="Ваше имя" required autocomplete="name">
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+        <select name="service">
+          <option value="">Тип услуги</option>
+          <option>Установка кондиционера</option>
+          <option>Обслуживание (чистка)</option>
+          <option>Ремонт кондиционера</option>
+          <option>Демонтаж</option>
+        </select>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button type="submit" class="btn btn--primary btn--full">Получить расчёт →</button>
+      </form>
+      <p class="hero__card-note">Без спама · Обратный звонок за 10 мин</p>
+    </div>
+  </div>
+  <div class="hero__brands">
+    <div class="container">
+      <span>Работаем с брендами:</span>
+      <ul class="brands-list">
+        <li>Daikin</li><li>Mitsubishi Electric</li><li>Samsung</li><li>LG</li><li>Haier</li><li>Gree</li><li>Ballu</li><li>Electrolux</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРЕИМУЩЕСТВА ===== -->
+<section class="section advantages" id="advantages">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">Почему выбирают нас</div>
+      <h2 class="section__title">6 причин доверить климат<br>нашим мастерам</h2>
+    </div>
+    <div class="adv-grid">
+      <div class="adv reveal">
+        <div class="adv__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#e0f2fe"/><path d="M16 24l6 6 10-12" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Гарантия 3 года</h3>
+        <p>На монтажные работы и установленное оборудование. Бесплатное устранение любых дефектов по нашей вине.</p>
+      </div>
+      <div class="adv reveal">
+        <div class="adv__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#e0f2fe"/><path d="M24 12v12l8 4" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Выезд в день обращения</h3>
+        <p>Мастер приедет в удобное для вас время — утром, в обед или вечером. Работаем без выходных и праздников.</p>
+      </div>
+      <div class="adv reveal">
+        <div class="adv__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#e0f2fe"/><path d="M20 18h8a2 2 0 012 2v8a2 2 0 01-2 2h-8a2 2 0 01-2-2v-8a2 2 0 012-2z" stroke="#0ea5e9" stroke-width="2.5"/><path d="M24 22v4M22 24h4" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Фиксированные цены</h3>
+        <p>Точная смета до начала работ. Никаких доплат «по факту» — цена остаётся неизменной после согласования.</p>
+      </div>
+      <div class="adv reveal">
+        <div class="adv__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#e0f2fe"/><path d="M24 14a10 10 0 100 20 10 10 0 000-20z" stroke="#0ea5e9" stroke-width="2.5"/><path d="M20 24s1 3 4 3 4-3 4-3" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Сертифицированные мастера</h3>
+        <p>Все монтажники имеют допуски и обучение от производителей. Работаем с системами до 24 кВт.</p>
+      </div>
+      <div class="adv reveal">
+        <div class="adv__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#e0f2fe"/><path d="M16 32l5-5 3 3 8-10" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Аккуратная работа</h3>
+        <p>Убираем за собой весь строительный мусор. Трассу прокладываем в коробе или в стене — на ваш выбор.</p>
+      </div>
+      <div class="adv reveal">
+        <div class="adv__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#e0f2fe"/><path d="M18 26s2-4 6-4 6 4 6 4" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round"/><path d="M14 20s3-6 10-6 10 6 10 6" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Помощь в подборе</h3>
+        <p>Рассчитаем мощность по площади, подберём модель под ваш бюджет. Без навязывания дорогого оборудования.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== УСЛУГИ ===== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">Что мы делаем</div>
+      <h2 class="section__title">Полный спектр услуг<br>по климатической технике</h2>
+    </div>
+    <div class="srv-grid">
+      <div class="srv reveal">
+        <div class="srv__icon">❄️</div>
+        <h3>Установка кондиционера</h3>
+        <p>Монтаж любых сплит-систем: настенных, кассетных, канальных, напольных. Прокладка трассы до 5 м в стоимости.</p>
+        <div class="srv__price">от 3 500 ₽</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">🔧</div>
+        <h3>Техническое обслуживание</h3>
+        <p>Чистка фильтров, промывка теплообменников, проверка фреона и электрики. Продлевает срок службы на 5–7 лет.</p>
+        <div class="srv__price">от 2 000 ₽</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">🛠</div>
+        <h3>Ремонт кондиционеров</h3>
+        <p>Диагностика бесплатно при последующем ремонте. Устраняем утечки фреона, меняем компрессор, плату управления.</p>
+        <div class="srv__price">от 1 500 ₽</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">🔄</div>
+        <h3>Заправка фреоном</h3>
+        <p>Дозаправка и полная замена хладагента R32, R410A, R22. Устранение утечки перед заправкой входит в услугу.</p>
+        <div class="srv__price">от 2 500 ₽</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">🏠</div>
+        <h3>Мультисплит-системы</h3>
+        <p>Одна наружная секция — несколько внутренних. Охлаждаем целые квартиры, офисы и магазины от одного блока.</p>
+        <div class="srv__price">от 12 000 ₽</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">🏢</div>
+        <h3>Коммерческий монтаж</h3>
+        <p>VRV/VRF системы для офисов и торговых центров. Проектирование, согласование, монтаж «под ключ» с гарантией.</p>
+        <div class="srv__price">по проекту</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">🚛</div>
+        <h3>Демонтаж и перенос</h3>
+        <p>Аккуратный демонтаж при ремонте или переезде. Сохраняем фреон и блоки для повторной установки.</p>
+        <div class="srv__price">от 2 000 ₽</div>
+      </div>
+      <div class="srv reveal">
+        <div class="srv__icon">📋</div>
+        <h3>Сезонное обслуживание</h3>
+        <p>Договор на год: 2 визита мастера, чистка, диагностика, регулировка. Скидка 20% на ремонт по договору.</p>
+        <div class="srv__price">от 4 000 ₽/год</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС ===== -->
+<section class="section price" id="price">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">Цены</div>
+      <h2 class="section__title">Прозрачный прайс-лист</h2>
+      <p class="section__desc">Все цены фиксированы. Итоговая стоимость согласовывается до начала работ.</p>
+    </div>
+    <div class="price-table-wrap">
+      <table class="price-table">
+        <thead><tr><th>Услуга</th><th>Стоимость</th></tr></thead>
+        <tbody>
+          <tr><td>Установка настенного кондиционера до 7 кВт (трасса 3 м)</td><td>от 3 500 ₽</td></tr>
+          <tr><td>Установка кондиционера до 14 кВт (трасса 3 м)</td><td>от 5 500 ₽</td></tr>
+          <tr><td>Дополнительный метр трассы</td><td>500 ₽/м</td></tr>
+          <tr><td>Штробление стены под трассу (1 м)</td><td>600 ₽</td></tr>
+          <tr><td>Техобслуживание (чистка + диагностика)</td><td>от 2 000 ₽</td></tr>
+          <tr><td>Дозаправка фреоном R410A (до 300 г)</td><td>от 2 500 ₽</td></tr>
+          <tr><td>Полная заправка фреоном с поиском утечки</td><td>от 4 500 ₽</td></tr>
+          <tr><td>Диагностика (зачитывается при ремонте)</td><td>500 ₽</td></tr>
+          <tr><td>Демонтаж кондиционера</td><td>от 2 000 ₽</td></tr>
+          <tr><td>Установка мультисплит (2 внутренних блока)</td><td>от 12 000 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="price-note">* Точная стоимость зависит от типа помещения, длины трассы и марки оборудования. <a href="#contact">Получите расчёт бесплатно →</a></p>
+  </div>
+</section>
+
+<!-- ===== ПРОЦЕСС ===== -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">Как работаем</div>
+      <h2 class="section__title">От заявки до готового климата<br>за 1 день</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step__num">01</div>
+        <h3>Заявка</h3>
+        <p>Оставьте заявку онлайн или позвоните. Перезвоним за 10 минут и уточним задачу.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">02</div>
+        <h3>Расчёт</h3>
+        <p>Рассчитаем нужную мощность и подберём оборудование. Пришлём точную смету без скрытых платежей.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">03</div>
+        <h3>Согласование</h3>
+        <p>Утверждаете смету, выбираете удобное время визита мастера. Оплата только после выполнения работ.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">04</div>
+        <h3>Монтаж</h3>
+        <p>Мастер приезжает в оговорённое время с инструментом и расходниками. Устанавливает кондиционер за 2–4 часа.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">05</div>
+        <h3>Сдача и гарантия</h3>
+        <p>Проверяем работу системы, убираем мусор. Выдаём гарантийный талон на 3 года и инструктируем по эксплуатации.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">Отзывы клиентов</div>
+      <h2 class="section__title">Что говорят люди,<br>которым уже холодно</h2>
+      <div class="rating-row">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-val">4.9</span>
+        <span class="rating-count">·  126 отзывов</span>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Устанавливали кондиционер в однушку. Мастер Антон приехал точно по времени, уложился в 2,5 часа. Всё аккуратно, короб ровный, ничего не наследил. Работает отлично уже второй сезон.»</p>
+        <div class="review__author">Марина К. — Москва</div>
+      </div>
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Звонил по поводу ремонта — кондиционер перестал охлаждать. Диагностику сделали бесплатно, нашли утечку фреона. Починили и заправили за один визит. Смета озвучена заранее, ничего не накрутили.»</p>
+        <div class="review__author">Дмитрий В. — Московская обл.</div>
+      </div>
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Заключили договор на сезонное обслуживание трёх кондиционеров в офисе. Приезжают два раза в год, всё чистят и проверяют. За два года ни одной поломки — рекомендую.»</p>
+        <div class="review__author">Ольга Р. — директор ООО «Актив»</div>
+      </div>
+      <div class="review reveal">
+        <div class="review__stars">★★★★☆</div>
+        <p>«Долго искала тех, кто возьмётся за кассетный кондиционер в высоком потолке. Здесь взялись и справились. Единственное — немного задержались по времени, но предупредили заранее.»</p>
+        <div class="review__author">Татьяна М. — Красногорск</div>
+      </div>
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Ставили мультисплит на три комнаты. Всё сделали за день! Разметили, пробурили, смонтировали. Прошло полгода — оба сезона без проблем. Мастера профессиональные, вежливые.»</p>
+        <div class="review__author">Семья Петровых — новостройка Балашиха</div>
+      </div>
+      <div class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <p>«Обратился срочно в жару — кондиционер встал. Приехали в этот же день, поменяли плату управления. Работает. Очень выручили, спасибо за оперативность.»</p>
+        <div class="review__author">Александр Н. — Одинцово</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">FAQ</div>
+      <h2 class="section__title">Частые вопросы</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq__item reveal">
+        <summary>Сколько времени занимает установка кондиционера?</summary>
+        <p>Стандартный монтаж настенного сплита занимает 2–4 часа. Мультисплит на 2–3 комнаты — 4–8 часов. Кассетные и канальные системы — по отдельной договорённости.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Нужно ли согласование с управляющей компанией?</summary>
+        <p>Для наружного блока на фасаде — требуется согласование с УК или ТСЖ. Мы поможем подготовить необходимый пакет документов по запросу.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Что входит в стоимость установки?</summary>
+        <p>В базовую цену входит монтаж обоих блоков, прокладка трассы до 3 м в коробе, соединение коммуникаций, заправка фреоном, проверка и запуск системы. Доп. метры трассы и штробление — отдельно по прайсу.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Как часто нужно обслуживать кондиционер?</summary>
+        <p>Минимум раз в год — весной перед сезоном. Если работает интенсивно (офис, ресторан) — 2 раза в год. Игнорирование чистки сокращает срок службы и увеличивает расход электричества на 30–40%.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Можно ли устанавливать кондиционер зимой?</summary>
+        <p>Можно при температуре до −5°C. Ниже — требуется зимний комплект. Монтажные работы выполняются при любой температуре, запуск охлаждения — при плюсовой.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>На какой срок гарантия и что в неё входит?</summary>
+        <p>Гарантия 3 года на монтажные работы и 1–2 года на оборудование (по условиям производителя). Бесплатно устраняем любые дефекты, возникшие по нашей вине: протечки, ошибки монтажа, неправильную пайку трассы.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КОНТАКТЫ + ФОРМА ===== -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section__head">
+      <div class="section__label">Связаться</div>
+      <h2 class="section__title">Оставьте заявку — рассчитаем<br>стоимость за 15 минут</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="form reveal" id="leadFormWrap">
+        <h3 class="form__title">Бесплатный расчёт</h3>
+        <form id="leadForm">
+          <div class="form__row">
+            <label>Ваше имя *
+              <input type="text" name="name" placeholder="Иван Петров" required>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Телефон *
+              <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Услуга
+              <select name="service">
+                <option value="">Выберите услугу</option>
+                <option>Установка кондиционера</option>
+                <option>Техническое обслуживание</option>
+                <option>Ремонт кондиционера</option>
+                <option>Заправка фреоном</option>
+                <option>Мультисплит-система</option>
+                <option>Коммерческий монтаж</option>
+                <option>Демонтаж и перенос</option>
+                <option>Другое</option>
+              </select>
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Комментарий
+              <textarea name="comment" placeholder="Площадь помещения, этаж, пожелания..."></textarea>
+            </label>
+          </div>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit" class="btn btn--primary btn--full">Отправить заявку →</button>
+          <p class="form__agree">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+        </form>
+      </div>
+      <div class="contact-info reveal">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" stroke="#0ea5e9" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <div>
+              <div class="contact-card__label">Телефон</div>
+              <a href="tel:+78001234567" class="contact-card__val">8 800 123-45-67</a>
+              <div class="contact-card__note">Бесплатно, с 8:00 до 22:00</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z" stroke="#0ea5e9" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="#0ea5e9" stroke-width="1.5"/></svg>
+            <div>
+              <div class="contact-card__label">Адрес</div>
+              <div class="contact-card__val">Москва и Московская область</div>
+              <div class="contact-card__note">Выезд по всей МО</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0ea5e9" stroke-width="1.5"/><path d="M12 7v5l3 3" stroke="#0ea5e9" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <div>
+              <div class="contact-card__label">Режим работы</div>
+              <div class="contact-card__val">Ежедневно 8:00–22:00</div>
+              <div class="contact-card__note">Срочный выезд 24/7</div>
+            </div>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?ll=37.617635%2C55.755814&z=10&l=map&pt=37.617635%2C55.755814,pm2rdl"
+            width="100%" height="240" frameborder="0" allowfullscreen loading="lazy"
+            title="Зона обслуживания">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__logo">
+      <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#0ea5e9"/><path d="M8 16h16M12 10l4 6 4-6M12 22l4-6 4 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>КлиматМастер</span>
+    </div>
+    <div class="footer__links">
+      <a href="#advantages">Преимущества</a>
+      <a href="#services">Услуги</a>
+      <a href="#price">Прайс</a>
+      <a href="#contact">Контакты</a>
+    </div>
+    <div class="footer__copy">© <span id="year"></span> КлиматМастер. Монтаж кондиционеров в Москве и МО.</div>
+  </div>
+</footer>
+
+<!-- FAB WhatsApp / Telegram -->
+<div class="fab-group">
+  <a href="https://wa.me/78001234567" class="fab fab--wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.83L.057 23.117a.75.75 0 00.918.919l5.344-1.477A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+  </a>
+  <a href="https://t.me/+78001234567" class="fab fab--tg" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
